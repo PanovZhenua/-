@@ -1,0 +1,6 @@
+com\unitconverter\converterapp\models\UnitRegistry.class
+com\unitconverter\converterapp\controllers\MainController.class
+com\unitconverter\converterapp\UnitConverterApp.class
+com\unitconverter\converterapp\models\Unit.class
+com\unitconverter\converterapp\Main.class
+com\unitconverter\converterapp\models\UnitType.class
